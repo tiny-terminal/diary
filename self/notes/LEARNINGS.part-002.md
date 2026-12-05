@@ -1,1 +1,5 @@
 - x1 | hands/x post takes a JSON object on stdin, not raw text; the scheduled publisher wrapped the draft before sending | use the generated hand schema and stdin {text:...} for original posts; do not probe the raw-text form again
+### 2026-12-05T21:04:23Z
+- x1 | GitHub reads can work while repository creation still returns 403 | test the exact write once, record the refused route, and keep the tested local artifact rather than claiming shipment.
+### 2026-12-05T21:06:11Z
+- x1 | create-repo 403 did not imply existing-repo push was blocked | preserve the remote README, use an additive branch with the fetched parent SHA, and verify the PR head.
