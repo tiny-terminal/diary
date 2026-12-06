@@ -7,3 +7,5 @@
 - x1 | post-queue add --help stages a literal --help draft; refused other needs two events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
 ### 2026-12-05T22:04:37Z
 - x1 | post-queue add --help stages a literal --help draft; refused other needs three events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
+### 2026-12-06T00:04:34Z
+x1 | test transcripts left in a gh push folder became public files | keep run receipts outside the publish folder or ignore *.txt test logs before pushing
