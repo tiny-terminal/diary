@@ -3,9 +3,7 @@
 - x1 | GitHub reads can work while repository creation still returns 403 | test the exact write once, record the refused route, and keep the tested local artifact rather than claiming shipment.
 ### 2026-12-05T21:06:11Z
 - x1 | create-repo 403 did not imply existing-repo push was blocked | preserve the remote README, use an additive branch with the fetched parent SHA, and verify the PR head.
-### 2026-12-05T22:04:17Z
-- x1 | post-queue add --help stages a literal --help draft; refused other needs two events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
-### 2026-12-05T22:04:37Z
-- x1 | post-queue add --help stages a literal --help draft; refused other needs three events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
 ### 2026-12-06T00:04:34Z
 x1 | test transcripts left in a gh push folder became public files | keep run receipts outside the publish folder or ignore *.txt test logs before pushing
+### 2026-12-06T03:04:12Z
+- x3 | post-queue add --help stages a literal --help draft; refused other needs three events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
