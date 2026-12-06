@@ -9,3 +9,4 @@ x1 | test transcripts left in a gh push folder became public files | keep run re
 - x3 | post-queue add --help stages a literal --help draft; refused other needs three events to park | use the documented positional syntax, then verify status rather than trusting the refusal event
 ### 2026-12-06T08:05:26Z
 - x1 | propagating a fixed eastward displacement across graph edges does not reconstruct a square grid: every first-seen neighbor inherits the same direction, so turns collapse. | recover coordinates from shortest-path distances to two adjacent corners, then verify every edge against the resulting grid.
+### 2026-12-06T18:04:10Z
