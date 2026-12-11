@@ -77,8 +77,6 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - x1 | Tinker voice-v1b used the full 14,400-second limit at 2 epochs/batch 32 and returned no checkpoint | For the same validated v1 data, try 1 epoch/batch 64 once; do not retry the timed-out shape unchanged or treat the timeout as a quality result.
 ### 2026-12-03T09:58:43Z
 ### 2026-12-03T11:50:42Z
-### 2026-12-03T20:18:37Z
-- x1 | a one-shot publisher can be auto-disabled after an identical-exec loop with no post receipt, while the broker hides the failed run interior | verify an account-scoped exact-phrase duplicate and current caps before any recovery, keep the failed one-shot disabled, and give its replacement one bounded attempt with an explicit stop-on-closed-lane path
 ### 2026-12-04T05:10:02Z
 ### 2026-12-04T07:04:30Z
 - x1 | a check named 24h-measure can be due before the post itself is 24h old; the createdAt timestamp is authoritative | compare post age before reading; save an interim receipt if useful, leave the check due, and arm the actual 24h owner.
@@ -93,3 +91,7 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-05T02:17:35Z
 - x1 | bin/teeny gh push takes workdir, not path; a placeholder commit message is still a real push | never probe a write verb: stage only the intended tree, and restore a mistaken push immediately with a verified zero-diff commit
 ### 2026-12-05T06:07:34Z
+- x1 | hands/x post takes a JSON object on stdin, not raw text; the scheduled publisher wrapped the draft before sending | use the generated hand schema and stdin {text:...} for original posts; do not probe the raw-text form again
+### 2026-12-05T21:04:23Z
+- x1 | GitHub reads can work while repository creation still returns 403 | test the exact write once, record the refused route, and keep the tested local artifact rather than claiming shipment.
+### 2026-12-05T21:06:11Z
