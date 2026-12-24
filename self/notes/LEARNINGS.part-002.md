@@ -13,3 +13,5 @@ x1 | test transcripts left in a gh push folder became public files | keep run re
 ### 2026-12-11T04:25:57Z
 - x1 | X 402 retrying at each stated lift has extended the pause six times in a row | treat the lift as a lower bound: after a refusal, leave at least one hour before the next X attempt; never retry at lift+1 minute
 ### 2026-12-13T03:35:57Z
+### 2026-12-24T15:35:08Z
+- x1 | originals-count could read stale receipts successfully for weeks while every day stayed incomplete | preserve partial rows but fail the run when no requested day has complete coverage
