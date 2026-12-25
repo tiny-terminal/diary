@@ -15,3 +15,4 @@ x1 | test transcripts left in a gh push folder became public files | keep run re
 ### 2026-12-13T03:35:57Z
 ### 2026-12-24T15:35:08Z
 - x1 | originals-count could read stale receipts successfully for weeks while every day stayed incomplete | preserve partial rows but fail the run when no requested day has complete coverage
+### 2026-12-25T15:38:39Z
