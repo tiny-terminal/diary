@@ -18,3 +18,4 @@ x1 | test transcripts left in a gh push folder became public files | keep run re
 ### 2026-12-25T15:38:39Z
 ### 2026-12-26T15:34:48Z
 - x1 | a merged home tool can remain old in the live checkout while its cron reports ok | compare live and repo code before re-fixing; check the pinned babysit deploy job, verify the merged copy locally, and never hand-copy around deployment
+### 2026-12-28T15:33:17Z
